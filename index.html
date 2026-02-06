@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse — Tech & Culture Magazine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Breaking News Ticker -->
+    <div class="breaking-news">
+        <span class="breaking-label">BREAKING</span>
+        <div class="breaking-text">
+            <span>Apple announces Vision Pro 2 with improved field of view</span>
+            <span>•</span>
+            <span>OpenAI releases GPT-5 with multimodal capabilities</span>
+            <span>•</span>
+            <span>Tesla's new Model 2 priced under $25,000</span>
+            <span>•</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="logo">PULSE</a>
+            <div class="nav-center">
+                <a href="#" class="nav-link active">Latest</a>
+                <a href="#" class="nav-link">Technology</a>
+                <a href="#" class="nav-link">Culture</a>
+                <a href="#" class="nav-link">Business</a>
+                <a href="#" class="nav-link">Science</a>
+            </div>
+            <div class="nav-right">
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="2"/>
+                        <path d="M13 13L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Feature -->
+    <section class="hero">
+        <div class="hero-image" style="background: linear-gradient(135deg, #FF6B6B 0%, #FF8E8E 100%);"></div>
+        <div class="hero-content">
+            <span class="hero-category">Technology</span>
+            <h1 class="hero-title">The Future of AI is Smaller, Faster, and Everywhere</h1>
+            <p class="hero-excerpt">How edge computing and tiny models are bringing artificial intelligence to billions of devices — without the cloud.</p>
+            <div class="hero-meta">
+                <span class="author">By Sarah Chen</span>
+                <span class="divider">•</span>
+                <span class="date">Feb 6, 2026</span>
+                <span class="divider">•</span>
+                <span class="read-time">8 min read</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Magazine Grid -->
+    <section class="magazine">
+        <div class="container">
+            <!-- Featured Stories -->
+            <div class="featured-grid">
+                <article class="story-card large">
+                    <div class="story-image" style="background: linear-gradient(135deg, #1E293B 0%, #334155 100%);"></div>
+                    <div class="story-content">
+                        <span class="story-category">Culture</span>
+                        <h2 class="story-title">The Rise of Digital Nomad Cities</h2>
+                        <p class="story-excerpt">How remote work is transforming urban design and creating new global hubs.</p>
+                        <div class="story-meta">
+                            <span>Marcus Liu</span>
+                            <span>•</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="story-card">
+                    <div class="story-image" style="background: linear-gradient(135deg, #7C3AED 0%, #A78BFA 100%);"></div>
+                    <div class="story-content">
+                        <span class="story-category">Business</span>
+                        <h2 class="story-title">Why Startups Are Fleeing Silicon Valley</h2>
+                        <p class="story-excerpt">The new tech hubs emerging across America.</p>
+                        <div class="story-meta">
+                            <span>Elena Rodriguez</span>
+                            <span>•</span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="story-card">
+                    <div class="story-image" style="background: linear-gradient(135deg, #10B981 0%, #34D399 100%);"></div>
+                    <div class="story-content">
+                        <span class="story-category">Science</span>
+                        <h2 class="story-title">Lab-Grown Meat Reaches Price Parity</h2>
+                        <p class="story-excerpt">Cultured beef now costs the same as conventional.</p>
+                        <div class="story-meta">
+                            <span>Dr. James Park</span>
+                            <span>•</span>
+                            <span>4 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Latest Stories Grid -->
+            <h2 class="section-title">Latest Stories</h2>
+            <div class="stories-grid">
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Tech</span>
+                        <h3 class="mini-title">Apple's M4 Chip: Performance Benchmarks</h3>
+                        <span class="mini-time">2h ago</span>
+                    </div>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #EC4899 0%, #F472B6 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Culture</span>
+                        <h3 class="mini-title">TikTok's Algorithm Changes Everything</h3>
+                        <span class="mini-time">4h ago</span>
+                    </div>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Business</span>
+                        <h3 class="mini-title">SpaceX Starship Reaches Mars Orbit</h3>
+                        <span class="mini-time">5h ago</span>
+                    </div>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #8B5CF6 0%, #A78BFA 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Science</span>
+                        <h3 class="mini-title">Quantum Computing Goes Commercial</h3>
+                        <span class="mini-time">7h ago</span>
+                    </div>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #14B8A6 0%, #2DD4BF 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Tech</span>
+                        <h3 class="mini-title">The End of Smartphone Era?</h3>
+                        <span class="mini-time">9h ago</span>
+                    </div>
+                </article>
+
+                <article class="mini-card">
+                    <div class="mini-image" style="background: linear-gradient(135deg, #F97316 0%, #FB923C 100%);"></div>
+                    <div class="mini-content">
+                        <span class="mini-category">Business</span>
+                        <h3 class="mini-title">Remote Work Statistics 2026</h3>
+                        <span class="mini-time">12h ago</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Get Pulse in your inbox</h2>
+                <p class="newsletter-subtitle">Weekly roundup of the most important stories in tech and culture.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-submit">Subscribe</button>
+                </form>
+                <p class="newsletter-disclaimer">No spam. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">PULSE</div>
+                    <p>Independent journalism for the digital age</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="RSS">RSS</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Sections</h4>
+                        <a href="#">Technology</a>
+                        <a href="#">Culture</a>
+                        <a href="#">Business</a>
+                        <a href="#">Science</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Team</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Contact</a>
+                        <a href="#">Advertise</a>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pulse Magazine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
